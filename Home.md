@@ -6,4 +6,3 @@ sl.no.|Name|USN
 
 ![](https://github.com/vinayakgbadiger/vinayakcool/blob/master/photo.jpg)
 
-![](https://github.com/vinayakgbadiger/vinayakcool/blob/master/IMG-20181027-WA0001.jpg)
