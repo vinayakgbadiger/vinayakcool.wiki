@@ -4,6 +4,3 @@ sl.no.|Name|USN
 ------|----|---
 1|Vinayak|1233
 
-![](https://github.com/vinayakgbadiger/vinayakcool/blob/master/photo.jpg)
-
-# abc
